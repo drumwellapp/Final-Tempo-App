@@ -2,28 +2,20 @@
 <html lang="en">
 <head>
   <style>
-    /* Lakihan X sa Search Bar - LAHAT ng klase ng X */
-div:has(input) button,
-div:has(input) span,
-div:has(input) div[class*="absolute"],
-div:has(input) svg{
-  width:28px !important;
-  height:28px !important;
-  min-width:28px !important;
-  min-height:28px !important;
-  font-size:28px !important;
-  line-height:1 !important;
-}
-div:has(input) button,
-div:has(input) span{
-  width:56px !important;
-  height:56px !important;
-  min-width:56px !important;
-  min-height:56px !important;
+    /* Lakihan X lang - hindi Search Box */
+div:has(input) [class*="absolute"]{
+  width:44px !important;
+  height:44px !important;
+  min-width:44px !important;
+  min-height:44px !important;
+  font-size:24px !important;
   display:flex !important;
   align-items:center !important;
   justify-content:center !important;
-  padding:12px !important;
+}
+div:has(input) [class*="absolute"] svg{
+  width:24px !important;
+  height:24px !important;
 }
 div.fixed.inset-0.z-50{
   align-items:flex-end !important;
