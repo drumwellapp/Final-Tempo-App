@@ -2,19 +2,28 @@
 <html lang="en">
 <head>
   <style>
-div.fixed.inset-0.z-50 > div{
+div.fixed.inset-0.z-50{
+  align-items:flex-end !important;
+}
+div.fixed.inset-0.z-50 > div,
+div.fixed.inset-0.z-50 > div > div{
   position:fixed !important;
   left:0 !important; right:0 !important; bottom:0 !important; top:auto !important;
-  height:85dvh !important;
-  max-height:85dvh !important;
-  min-height:85dvh !important;
+  height:85vh !important;
+  max-height:85vh !important;
+  min-height:85vh !important;
   overflow:hidden !important;
   display:flex !important;
   flex-direction:column !important;
+  transition:none !important;
+  animation:none !important;
 }
 div.fixed.inset-0.z-50 div[class*="flex-1"]{
   overflow-y:auto !important;
   overscroll-behavior:contain !important;
+}
+div.fixed.inset-0.z-50 input{
+  font-size:16px !important;
 }
 </style>
   <script>
