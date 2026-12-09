@@ -40,7 +40,16 @@ div.fixed.inset-0.z-50 div[class*="flex-1"]{
 div.fixed.inset-0.z-50 input{
   font-size:16px !important;
 }
-</style>
+/* Manipis na song titles, Bold pa din headers */
+[class*="font-bold"],
+[class*="font-semibold"],
+[class*="font-extrabold"]{
+  font-weight:400 !important;
+}
+h1, h2, h3{
+  font-weight:700 !important;
+}
+  </style>
   <script>
 // OFFLINE FIX - Drummer Pro: when running as APK / file://, there is no server for fetch("actions").
 // This shim stores songs + setlists in localStorage so Save Song works offline.
