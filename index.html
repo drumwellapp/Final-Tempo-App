@@ -48,6 +48,13 @@ div.fixed.inset-0.z-50 input{
 h1, h2, h3{
   font-weight:800 !important;
 }
+  /* 3-dot menu - wag lumampas sa kanan */
+div[class*="absolute"]:has(button){
+  right:8px !important;
+  left:auto !important;
+  transform:none !important;
+  max-width:calc(100vw - 16px) !important;
+}
   </style>
   <script>
 // OFFLINE FIX - Drummer Pro: when running as APK / file://, there is no server for fetch("actions").
