@@ -2,8 +2,7 @@
 <html lang="en">
 <head>
   <style>
-    /* Lakihan X lang - hindi Search Box */
-div:has(input) [class*="absolute"]{
+div:has(> input) > [class*="absolute"]{
   width:44px !important;
   height:44px !important;
   min-width:44px !important;
@@ -13,7 +12,7 @@ div:has(input) [class*="absolute"]{
   align-items:center !important;
   justify-content:center !important;
 }
-div:has(input) [class*="absolute"] svg{
+div:has(>input)>[class*="absolute"] svg{
   width:20px !important;
   height:20px !important;
 }
